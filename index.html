@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ChuckSales — Raise Liquidity</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header class="navbar">
+
+        <div class="logo">
+            <span class="logo-dot"></span>
+            ChuckSales
+        </div>
+
+        <nav class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#features">Features</a>
+            <a href="#how-it-works">How it works</a>
+        </nav>
+
+        <button class="connect-btn" id="connectBtn">
+            Connect wallet
+        </button>
+
+        <button class="menu-btn" id="menuBtn">
+            ☰
+        </button>
+
+    </header>
+
+
+    <!-- ================= MOBILE MENU ================= -->
+
+    <div class="mobile-menu" id="mobileMenu">
+
+        <a href="#home">Home</a>
+        <a href="#features">Features</a>
+        <a href="#how-it-works">How it works</a>
+
+        <button class="connect-btn">
+            Connect wallet
+        </button>
+
+    </div>
+
+
+    <!-- ================= NOTIFICATION PANEL ================= -->
+
+    <aside class="notifications">
+
+        <div class="notification-header">
+            <h3>Notifications</h3>
+
+            <button id="clearNotifications">
+                All
+            </button>
+        </div>
+
+        <div id="notificationList">
+
+            <div class="notification">
+                <span class="notification-icon"></span>
+
+                <div>
+                    <strong>A new coin has been added.</strong>
+                    <small>Contribution • 2h ago</small>
+                </div>
+            </div>
+
+            <div class="notification">
+                <span class="notification-icon"></span>
+
+                <div>
+                    <strong>A new coin has been added.</strong>
+                    <small>Contribution • 2h ago</small>
+                </div>
+            </div>
+
+            <div class="notification">
+                <span class="notification-icon"></span>
+
+                <div>
+                    <strong>A new coin has been added.</strong>
+                    <small>Contribution • 2h ago</small>
+                </div>
+            </div>
+
+            <div class="notification">
+                <span class="notification-icon"></span>
+
+                <div>
+                    <strong>A new coin has been added.</strong>
+                    <small>Contribution • 2h ago</small>
+                </div>
+            </div>
+
+        </div>
+
+    </aside>
+
+
+    <!-- ================= MAIN ================= -->
+
+    <main>
+
+        <!-- ================= HERO ================= -->
+
+        <section class="hero" id="home">
+
+            <div class="hero-background"></div>
+
+            <div class="hero-content">
+
+                <div class="small-badge">
+                    ● Decentralized liquidity platform
+                </div>
+
+                <h1>
+                    Never struggle to
+                    <span>raise liquidity</span>
+                </h1>
+
+                <p>
+                    A dedicated solution to help you launch your project
+                    and raise liquidity through presales.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <button class="primary-btn" onclick="scrollToSection('features')">
+                        Launch app
+                    </button>
+
+                    <button class="secondary-btn" onclick="scrollToSection('how-it-works')">
+                        List my project
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- STATS -->
+
+            <div class="stats">
+
+                <div class="stat">
+                    <strong data-target="534">0+</strong>
+                    <span>Listed projects</span>
+                </div>
+
+                <div class="stat">
+                    <strong data-target="534">0+</strong>
+                    <span>Contributors</span>
+                </div>
+
+                <div class="stat">
+                    <strong data-target="534">0+</strong>
+                    <span>Projects</span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= FEATURES ================= -->
+
+        <section class="features" id="features">
+
+            <!-- FEATURE 1 -->
+
+            <article class="feature">
+
+                <div class="feature-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1639322537228-f710d846310a?auto=format&fit=crop&w=800&q=80"
+                        alt="Digital technology">
+                </div>
+
+                <div class="feature-content">
+
+                    <span class="feature-number">01</span>
+
+                    <h2>Transparent Presale</h2>
+
+                    <p>
+                        Make your project visible and allow contributors
+                        to participate in a transparent and organized
+                        fundraising process.
+                    </p>
+
+                    <button class="small-btn">
+                        Get started
+                    </button>
+
+                </div>
+
+            </article>
+
+
+            <!-- FEATURE 2 -->
+
+            <article class="feature reverse">
+
+                <div class="feature-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?auto=format&fit=crop&w=800&q=80"
+                        alt="Secure transaction">
+                </div>
+
+                <div class="feature-content">
+
+                    <span class="feature-number">02</span>
+
+                    <h2>Secure Transactions</h2>
+
+                    <p>
+                        Security comes first. Every transaction is designed
+                        to provide users with a reliable and protected
+                        contribution experience.
+                    </p>
+
+                    <button class="small-btn">
+                        Learn more
+                    </button>
+
+                </div>
+
+            </article>
+
+
+            <!-- FEATURE 3 -->
+
+            <article class="feature">
+
+                <div class="feature-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&q=80"
+                        alt="Network distribution">
+                </div>
+
+                <div class="feature-content">
+
+                    <span class="feature-number">03</span>
+
+                    <h2>Fair Distribution</h2>
+
+                    <p>
+                        Create a fair and transparent environment where
+                        contributors can participate and projects can
+                        distribute their tokens efficiently.
+                    </p>
+
+                    <button class="small-btn">
+                        Explore
+                    </button>
+
+                </div>
+
+            </article>
+
+        </section>
+
+
+        <!-- ================= CTA ================= -->
+
+        <section class="cta">
+
+            <div class="cta-content">
+
+                <span class="small-badge">
+                    BUILT FOR PROJECTS
+                </span>
+
+                <h2>
+                    Ready to be part of the
+                    <span>future of presale liquidity?</span>
+                </h2>
+
+                <p>
+                    Start your project, connect with contributors and
+                    build your liquidity ecosystem.
+                </p>
+
+                <div class="cta-buttons">
+
+                    <button class="dark-btn" onclick="openModal()">
+                        Get started
+                    </button>
+
+                    <button class="outline-dark-btn" onclick="scrollToSection('how-it-works')">
+                        How it works
+                    </button>
+
+                </div>
+
+            </div>
+
+            <div class="cta-image">
+
+                <div class="code-card">
+                    <span>Liquidity Center</span>
+                    <code>
+                        function launchProject() {
+                            connectWallet();
+                            raiseLiquidity();
+                            distributeTokens();
+                        }
+                    </code>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= HOW IT WORKS ================= -->
+
+        <section class="how-it-works" id="how-it-works">
+
+            <div class="section-heading">
+
+                <span class="small-badge">
+                    SIMPLE PROCESS
+                </span>
+
+                <h2>How it works</h2>
+
+                <p>
+                    Get started in a few simple steps.
+                </p>
+
+            </div>
+
+
+            <div class="steps">
+
+                <div class="step">
+
+                    <div class="step-number">1</div>
+
+                    <div class="step-icon">◈</div>
+
+                    <div>
+                        <h3>Connect wallet</h3>
+
+                        <p>
+                            Connect your crypto wallet securely to
+                            access the platform.
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <div class="step">
+
+                    <div class="step-number">2</div>
+
+                    <div class="step-icon">◆</div>
+
+                    <div>
+                        <h3>Send funds</h3>
+
+                        <p>
+                            Contributors can send funds directly
+                            through the platform.
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <div class="step">
+
+                    <div class="step-number">3</div>
+
+                    <div class="step-icon">◇</div>
+
+                    <div>
+                        <h3>Receive tokens</h3>
+
+                        <p>
+                            Contributors receive their allocated
+                            project tokens.
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <div class="step">
+
+                    <div class="step-number">4</div>
+
+                    <div class="step-icon">▣</div>
+
+                    <div>
+                        <h3>Dashboard</h3>
+
+                        <p>
+                            Track your contributions, project activity
+                            and liquidity progress.
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <div class="step">
+
+                    <div class="step-number">5</div>
+
+                    <div class="step-icon">▦</div>
+
+                    <div>
+                        <h3>Distribution</h3>
+
+                        <p>
+                            Tokens are distributed according to the
+                            project's configured allocation.
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <div class="footer-logo">
+            <span class="logo-dot"></span>
+            ChuckSales
+        </div>
+
+        <div class="footer-column">
+
+            <h4>Product</h4>
+
+            <a href="#features">Features</a>
+            <a href="#how-it-works">How it works</a>
+            <a href="#">Dashboard</a>
+
+        </div>
+
+
+        <div class="footer-column">
+
+            <h4>Resources</h4>
+
+            <a href="#">Documentation</a>
+            <a href="#">Community</a>
+            <a href="#">Support</a>
+
+        </div>
+
+
+        <div class="socials">
+
+            <a href="#">𝕏</a>
+            <a href="#">◉</a>
+            <a href="#">◎</a>
+
+        </div>
+
+    </footer>
+
+
+    <!-- ================= MODAL ================= -->
+
+    <div class="modal" id="modal">
+
+        <div class="modal-box">
+
+            <button class="modal-close" onclick="closeModal()">
+                ×
+            </button>
+
+            <h2>Connect your wallet</h2>
+
+            <p>
+                Select a wallet to continue.
+            </p>
+
+            <button class="wallet-option">
+                🦊 MetaMask
+            </button>
+
+            <button class="wallet-option">
+                ◉ WalletConnect
+            </button>
+
+            <button class="wallet-option">
+                ◇ Coinbase Wallet
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
